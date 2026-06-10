@@ -1,0 +1,40 @@
+{
+	"servers": {
+		"playwright-test": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"playwright",
+				"run-test-mcp-server"
+			]
+		},
+		
+		"Server Name": {
+			"command": "npx",
+			"args": [
+				"@playwright/mcp@0.0.75",
+				"${input:args}"
+			],
+			"cwd": "${input:cwd}",
+			"sandboxEnabled": false,
+			"dev": {
+				"watch": [],
+				"debug": {}
+			},
+			"env": {},
+			"type": "stdio"
+		}
+	},
+	"inputs": [
+		{
+			"id": "args",
+			"type": "promptString",
+			"description": "Arguments"
+		},
+		{
+			"id": "cwd",
+			"type": "promptString",
+			"description": "Working Directory"
+		}
+	]
+}
