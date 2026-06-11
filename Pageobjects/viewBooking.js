@@ -6,7 +6,7 @@ class viewBooking {
         this.viewDetails = page.locator('button:has-text("View Details")');
         //this.bookingReferenceText = page.locator('.flex span[class*="font-medium"]');
     }   
-
+   //comment
     async clickViewBooking() {
         await this.viewBooking.click();
     }
